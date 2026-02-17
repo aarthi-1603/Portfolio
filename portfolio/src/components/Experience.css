@@ -1,0 +1,24 @@
+.experience {
+  padding: 3rem 1rem;
+  background: #f7f7f7;
+}
+.experience h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.experience ul {
+  list-style: none;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0;
+}
+.experience li {
+  background: #fff;
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.experience h3 {
+  margin: 0 0 0.5rem 0;
+}
